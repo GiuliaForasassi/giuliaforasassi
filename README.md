@@ -6,13 +6,9 @@
 <!-- CONTACTS -->
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/giulia-forasassi/">
-    <img src="https://img.shields.io/badge/LinkedIn-8E7DBE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/giulia-forasassi/"><img src="https://img.shields.io/badge/LinkedIn-8E7DBE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:giulia.forasassi@mail.polimi.it">
-    <img src="https://img.shields.io/badge/Contact%20me-8E7DBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" />
-  </a>
+  <a href="mailto:giulia.forasassi@mail.polimi.it"><img src="https://img.shields.io/badge/Contact%20me-8E7DBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" /></a>
 </p>
 
 <!-- ABOUT ME -->
