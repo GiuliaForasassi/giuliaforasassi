@@ -70,6 +70,16 @@ I'm a Master's student in **Computer Science and Engineering** at **Politecnico 
   Real-time 3D explorable castle game featuring advanced shading and shadow mapping.  
   *C++ · Vulkan · GLSL · GLM*
 
+### 💻 Software Development & Engineering
+
+- **[SpotiQuiz](https://github.com/GiuliaForasassi/Spotiquiz)**  
+  Cross-platform mobile application for Spotify-based music quizzes, developed for iOS and Android.  
+  *Dart · Flutter · Mobile Development*
+
+- **[Database-Driven Web Application](https://github.com/GiuliaForasassi/Db2-Project)**  
+  Web application featuring a Java backend with JPA for data persistence and MySQL database integration.  
+  *Java · JPA · SQL · MySQL*
+
 ## 🐍 Contribution Snake
 
 ![Contribution Snake](https://raw.githubusercontent.com/GiuliaForasassi/giuliaforasassi/output/github-snake.svg)
