@@ -9,6 +9,10 @@
   <a href="https://www.linkedin.com/in/giulia-forasassi/">
     <img src="https://img.shields.io/badge/LinkedIn-8E7DBE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  &nbsp;
+  <a href="mailto:giulia.forasassi@mail.polimi.it">
+    <img src="https://img.shields.io/badge/Contact%20me-8E7DBE?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" />
+  </a>
 </p>
 
 <!-- ABOUT ME -->
@@ -21,7 +25,7 @@ I'm a Master's student in **Computer Science and Engineering** at **Politecnico 
 - 🎓 **MSc in Computer Science and Engineering** — Politecnico di Milano
 - 🤖 Currently working on my Master's thesis on **Reinforcement Learning for Hotel Dynamic Pricing**
 - 🧠 Interested in **Artificial Intelligence, Deep Learning, and intelligent systems**
-- 💍 Almost married to @fedem96
+- 💍 Almost married to [@fedem96](https://github.com/fedem96)
 - 🐈 Cat lover
 
 <!-- TECHNOLOGIES -->
