@@ -64,10 +64,6 @@ I'm a Master's student in **Computer Science and Engineering** at **Politecnico 
 
 ## 🐍 Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GiuliaForasassi/GiuliaForasassi/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GiuliaForasassi/GiuliaForasassi/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/GiuliaForasassi/GiuliaForasassi/output/github-snake.svg" width="100%" />
-</picture>
+![Contribution Snake](https://raw.githubusercontent.com/GiuliaForasassi/giuliaforasassi/output/github-snake.svg)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A99ACB,100:625783&height=100&section=footer" />
