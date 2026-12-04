@@ -26,13 +26,17 @@ I'm a Master's student in **Computer Science and Engineering** at **Politecnico 
 
 <!-- TECHNOLOGIES -->
 
+
 ## 🛠️ Languages & Technologies
 
 | Category | Technologies |
 | :--- | :--- |
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,cpp,c,java" height="40" /> |
-| **AI & Data Science** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="40" /> |
-| **Tools & Development** | <img src="https://skillicons.dev/icons?i=git,github,linux,docker,latex" height="40" /> |
+| **Programming Languages** | <img src="https://skillicons.dev/icons?i=python" height="40" title="Python" alt="Python" /> <img src="https://skillicons.dev/icons?i=cpp" height="40" title="C++" alt="C++" /> <img src="https://skillicons.dev/icons?i=c" height="40" title="C" alt="C" /> <img src="https://skillicons.dev/icons?i=java" height="40" title="Java" alt="Java" /> |
+| **AI & Data Science** | <img src="https://skillicons.dev/icons?i=pytorch" height="40" title="PyTorch" alt="PyTorch" /> <img src="https://skillicons.dev/icons?i=tensorflow" height="40" title="TensorFlow" alt="TensorFlow" /> <img src="https://skillicons.dev/icons?i=sklearn" height="40" title="Scikit-learn" alt="Scikit-learn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="40" title="NumPy" alt="NumPy" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="40" title="Pandas" alt="Pandas" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="40" title="Matplotlib" alt="Matplotlib" /> |
+| **Reinforcement Learning** | Gymnasium · Stable-Baselines3 · MLflow |
+| **Computer Graphics** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vulkan/vulkan-original.svg" width="40" height="40" title="Vulkan" alt="Vulkan" /> <img src="https://skillicons.dev/icons?i=godot" height="40" title="Godot" alt="Godot" />
+| **Tools & Development** | <img src="https://skillicons.dev/icons?i=git" height="40" title="Git" alt="Git" /> <img src="https://skillicons.dev/icons?i=github" height="40" title="GitHub" alt="GitHub" /> <img src="https://skillicons.dev/icons?i=linux" height="40" title="Linux" alt="Linux" /> <img src="https://skillicons.dev/icons?i=docker" height="40" title="Docker" alt="Docker" /> <img src="https://skillicons.dev/icons?i=latex" height="40" title="LaTeX" alt="LaTeX" /> <img src="https://skillicons.dev/icons?i=githubactions" height="40" title="GitHub Actions" alt="GitHub Actions" /> |
+
 
 <!-- PROJECTS -->
 
